@@ -1,0 +1,435 @@
+/* Enhanced CSS for Aakash Saini Portfolio - Futuristic Theme */
+
+/* Typewriter effect */
+.typewriter-text {
+    overflow: hidden;
+    border-right: 3px solid #00ff88;
+    white-space: nowrap;
+    animation: typewriter 3s steps(30) 1s 1 normal both, blink 1s infinite;
+}
+
+/* Blink animation for typewriter cursor */
+@keyframes blink {
+    0%, 50% { 
+        border-color: #00ff88; 
+    }
+    51%, 100% { 
+        border-color: transparent; 
+    }
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+    0% { 
+        opacity: 0; 
+        transform: translateY(30px); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+/* Slide up animation */
+@keyframes slideUp {
+    0% { 
+        opacity: 0; 
+        transform: translateY(40px); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+/* Typewriter animation */
+@keyframes typewriter {
+    0% { 
+        width: 0; 
+    }
+    100% { 
+        width: 100%; 
+    }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(10px);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #6366f1, #00ff88);
+    border-radius: 6px;
+    border: 2px solid rgba(15, 23, 42, 0.8);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #00ff88, #6366f1);
+}
+
+/* Selection styling */
+::selection {
+    background: rgba(0, 255, 136, 0.3);
+    color: #00ff88;
+}
+
+/* Focus styles for form elements */
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #00ff88;
+    box-shadow: 0 0 0 4px rgba(0, 255, 136, 0.1);
+    transform: scale(1.02);
+}
+
+/* Project card hover effects */
+.project-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 30px 60px rgba(0, 255, 136, 0.2);
+}
+
+/* Skill icon hover effects */
+.skill-icon:hover {
+    transform: translateY(-8px) scale(1.05);
+}
+
+/* Social media link hover effects */
+.social-link:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0, 255, 136, 0.2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .typewriter-text {
+        font-size: 1.25rem;
+    }
+    
+    .project-card:hover {
+        transform: translateY(-8px) scale(1.01);
+    }
+    
+    .skill-icon:hover {
+        transform: translateY(-5px) scale(1.03);
+    }
+}
+
+/* Loading animation for images */
+.image-loading {
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.8) 25%, rgba(99, 102, 241, 0.3) 50%, rgba(15, 23, 42, 0.8) 75%);
+    background-size: 200% 100%;
+    animation: loading 2s infinite;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Floating animation for hero elements */
+.floating {
+    animation: floating 6s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Gradient text effect */
+.gradient-text {
+    background: linear-gradient(45deg, #6366f1, #00ff88, #22d3ee, #6366f1);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradient-shift 4s ease infinite;
+}
+
+@keyframes gradient-shift {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Button hover effects */
+.btn-primary {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.btn-primary:hover::before {
+    left: 100%;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #8b5cf6, #6366f1);
+    transform: scale(1.05);
+    box-shadow: 0 15px 35px rgba(99, 102, 241, 0.4);
+}
+
+.btn-secondary {
+    border: 2px solid #00ff88;
+    color: #00ff88;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-secondary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: #00ff88;
+    transition: left 0.3s ease;
+    z-index: -1;
+}
+
+.btn-secondary:hover::before {
+    left: 0;
+}
+
+.btn-secondary:hover {
+    color: #000;
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 255, 136, 0.3);
+}
+
+/* Glow effects */
+.glow-effect {
+    position: relative;
+}
+
+.glow-effect::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: inherit;
+    background: linear-gradient(45deg, #6366f1, #00ff88, #22d3ee);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: -1;
+}
+
+.glow-effect:hover::after {
+    opacity: 0.3;
+}
+
+/* Particle effects for background */
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: #00ff88;
+    border-radius: 50%;
+    animation: particle-float 8s infinite linear;
+}
+
+@keyframes particle-float {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Text reveal animation */
+.text-reveal {
+    overflow: hidden;
+    position: relative;
+}
+
+.text-reveal::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, #00ff88, transparent);
+    animation: text-reveal 2s ease-in-out infinite;
+}
+
+@keyframes text-reveal {
+    0% {
+        transform: translateX(-100%);
+    }
+    50% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+/* Enhanced focus states */
+button:focus, a:focus, input:focus, textarea:focus {
+    outline: 2px solid #00ff88;
+    outline-offset: 2px;
+}
+
+/* Custom animations for specific elements */
+.animate-float-slow {
+    animation: float 8s ease-in-out infinite;
+}
+
+.animate-glow-pulse {
+    animation: glow-pulse 3s ease-in-out infinite alternate;
+}
+
+@keyframes glow-pulse {
+    0% {
+        box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+    }
+    100% {
+        box-shadow: 0 0 40px rgba(0, 255, 136, 0.6), 0 0 60px rgba(0, 255, 136, 0.3);
+    }
+}
+
+/* Enhanced mobile menu */
+.mobile-menu {
+    backdrop-filter: blur(20px);
+    background: rgba(15, 23, 42, 0.95);
+    border: 1px solid rgba(0, 255, 136, 0.2);
+}
+
+/* Scroll to top button enhancement */
+.scroll-to-top {
+    background: linear-gradient(135deg, #6366f1, #00ff88);
+    border: 2px solid rgba(0, 255, 136, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.scroll-to-top:hover {
+    background: linear-gradient(135deg, #00ff88, #6366f1);
+    transform: scale(1.1) rotate(360deg);
+    box-shadow: 0 10px 30px rgba(0, 255, 136, 0.4);
+}
+
+/* Notification enhancement */
+.notification {
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(0, 255, 136, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Form input enhancement */
+input, textarea {
+    backdrop-filter: blur(10px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+input:hover, textarea:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 255, 136, 0.1);
+}
+
+/* Enhanced section transitions */
+section {
+    position: relative;
+    overflow: hidden;
+}
+
+section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #00ff88, transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+section:hover::before {
+    opacity: 1;
+}
+
+/* Custom cursor for interactive elements */
+.project-card, .skill-icon, button, a {
+    cursor: pointer;
+}
+
+/* Enhanced typography */
+.font-orbitron {
+    letter-spacing: 0.05em;
+}
+
+.font-space {
+    letter-spacing: 0.02em;
+}
+
+/* Performance optimizations */
+.project-card, .skill-icon, .social-link {
+    will-change: transform;
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .text-gray-400 {
+        color: #ffffff !important;
+    }
+    
+    .border-purple-500\/30 {
+        border-color: #00ff88 !important;
+    }
+} 
